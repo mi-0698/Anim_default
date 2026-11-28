@@ -1,0 +1,29 @@
+{
+  "name": "Anim_default",
+  "id": "com.mi-0698.anim_default",
+  "url": "https://mi-0698.github.io/Anim_default/index.json",
+  "author": "mi00",
+  "packages": {
+    "com.mi-0698.anim_default": {
+      "versions": {
+        "1.0.0": {
+          "name": "com.mi-0698.anim_default",
+          "version": "1.0.0",
+          "displayName": "Anim_default",
+          "description": "",
+          "unity": "2022.3",
+          "license": "MIT",
+          "author": {
+            "name": "mi00",
+            "url": "https://github.com/mi-0698"
+          },
+          "keywords": [],
+          "dependencies": {},
+          "vpmDependencies": {},
+          "url": "https://github.com/mi-0698/Anim_default/releases/download/v1.0.0/com.mi-0698.anim_default-1.0.0.zip",
+          "zipSHA256": "9cf7c1146ede8c63addd2c6d335345e8b6e118170e1f8a8c2506c4d02bf57544"
+        }
+      }
+    }
+  }
+}

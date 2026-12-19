@@ -1,8 +1,8 @@
 {
   "name": "com.mi-0698.anim_default",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "displayName": "Anim_default",
-  "description": "",
+  "description": "アニメーターのトランジションの初期設定を変更",
   "unity": "2022.3",
   "license": "MIT",
   "author": {

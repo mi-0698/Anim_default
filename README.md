@@ -1,6 +1,6 @@
 # Anim_default
 
-Unity / VRChat tool package.
+アニメーターのトランジションの初期設定を変更
 
 ## Package Info
 - **Package Name**: `com.mi-0698.anim_default`
